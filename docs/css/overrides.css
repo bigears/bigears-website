@@ -1,0 +1,6 @@
+/* Site fixes on top of the Webflow stylesheet (loaded after it). */
+
+/* Yellow buttons: Webflow made some labels bold with <strong> ("Find out more") and left others thin
+   ("Contact us", "Explore"), which are hard to read white-on-yellow. Make them all bold (2026-12-07). */
+.button, .button-2 { font-weight: 700; }
+.button strong, .button-2 strong { font-weight: inherit; }
